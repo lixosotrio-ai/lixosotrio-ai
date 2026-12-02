@@ -68,15 +68,22 @@ que estamos construindo.**
 
 ## 📊 GitHub Stats
 
-![Estatísticas do GitHub](https://github-stats-extended.vercel.app/api?username=lixosotrio-ai&show_icons=true&theme=tokyonight&hide_border=true)
+![Resumo do perfil](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lixosotrio-ai&theme=tokyonight)
 
-![Linguagens mais usadas](https://github-stats-extended.vercel.app/api/top-langs/?username=lixosotrio-ai&layout=donut&theme=tokyonight&hide_border=true)
+![Estatísticas do GitHub](https://github-stats-extended.vercel.app/api?username=lixosotrio-ai&show_icons=true&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 📫 Contato
 
-[![E-mail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:triolixoso@gmail.com)
+[![E-mail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lixosotrio@gmail.com)
+
+[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@triolixoso)
+
+![Instagram em breve](https://img.shields.io/badge/Instagram-Em_breve-555555?style=for-the-badge&logo=instagram&logoColor=white)
+
+![YouTube em breve](https://img.shields.io/badge/YouTube-Em_breve-555555?style=for-the-badge&logo=youtube&logoColor=white)
+
 
 **Este perfil acompanha a evolução da equipe e dos projetos
 que estamos construindo.**
