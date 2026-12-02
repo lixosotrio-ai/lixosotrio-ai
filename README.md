@@ -1,4 +1,4 @@
-# 🧠 Lixosotrio AI 👋
+# Lixosotrio AI 👋
 
 ### Conhecimento organizado. Ideias em desenvolvimento.
 
