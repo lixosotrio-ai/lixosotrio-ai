@@ -1,16 +1,82 @@
-## Hi there 👋
+# 🧠 Lixosotrio AI 👋
 
-<!--
-**lixosotrio-ai/lixosotrio-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Conhecimento organizado. Ideias em desenvolvimento.
 
-Here are some ideas to get you started:
+Somos uma equipe de três integrantes explorando inteligência
+artificial, desenvolvimento de software e produção digital.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Usamos este espaço para organizar projetos, documentar decisões
+e transformar aprendizado em soluções práticas.
+
+---
+
+## 🚀 Projeto principal: Second Brain
+
+Nosso Second Brain é uma base compartilhada de conhecimento,
+construída com Obsidian, Git, GitHub e apoio do Claude.
+
+O objetivo é manter informações e decisões acessíveis, reduzir
+trabalho repetido e preservar o contexto dos nossos projetos.
+
+### O que estamos construindo
+
+- **Memória dos projetos:** objetivos, decisões e referências.
+- **Documentação compartilhada:** informações organizadas para a equipe.
+- **Skills para o Claude:** instruções reutilizáveis para tarefas recorrentes.
+- **Histórico de evolução:** registro de alterações com Git e GitHub.
+- **Fluxos de trabalho:** processos que revisamos conforme aprendemos.
+
+---
+
+## ⚙️ Ferramentas utilizadas
+
+| Ferramenta | Aplicação |
+| --- | --- |
+| Obsidian | Notas, mapas mentais e organização do conhecimento |
+| Git e GitHub | Versionamento e colaboração |
+| Claude | Apoio à execução, documentação e desenvolvimento de skills |
+| Markdown | Documentação em formato simples e acessível |
+
+---
+
+## 🔭 Áreas de interesse
+
+Além do Second Brain, queremos explorar projetos envolvendo:
+
+- Desenvolvimento de sites e aplicações.
+- Automações, bots e integrações com IA.
+- Produção audiovisual, animação 3D e conteúdo digital.
+- Soluções digitais com potencial de gerar renda.
+
+Essas áreas representam possibilidades de desenvolvimento.
+Os projetos serão apresentados conforme forem tomando forma.
+
+---
+
+## 🛠️ Como trabalhamos
+
+1. Definimos o objetivo e os critérios de conclusão.
+2. Organizamos o contexto e as referências.
+3. Desenvolvemos e verificamos o resultado.
+4. Registramos decisões e melhorias úteis.
+5. Reutilizamos o que funciona nos próximos projetos.
+
+**Este perfil acompanha a evolução da equipe e dos projetos
+que estamos construindo.**
+
+---
+
+## 📊 GitHub Stats
+
+![Estatísticas do GitHub](https://github-stats-extended.vercel.app/api?username=lixosotrio-ai&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Linguagens mais usadas](https://github-stats-extended.vercel.app/api/top-langs/?username=lixosotrio-ai&layout=donut&theme=tokyonight&hide_border=true)
+
+---
+
+## 📫 Contato
+
+[![E-mail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:triolixoso@gmail.com)
+
+**Este perfil acompanha a evolução da equipe e dos projetos
+que estamos construindo.**
