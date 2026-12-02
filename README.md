@@ -78,7 +78,7 @@ que estamos construindo.**
 
 [![E-mail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lixosotrio@gmail.com)
 
-[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@triolixoso)
+[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@historinhasbr3d)
 
 ![Instagram em breve](https://img.shields.io/badge/Instagram-Em_breve-555555?style=for-the-badge&logo=instagram&logoColor=white)
 
