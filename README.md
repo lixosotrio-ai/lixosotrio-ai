@@ -80,9 +80,9 @@ que estamos construindo.**
 
 [![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@historinhasbr3d)
 
-![Instagram em breve](https://img.shields.io/badge/Instagram-Em_breve-555555?style=for-the-badge&logo=instagram&logoColor=white)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/historinhassbr/)
 
-![YouTube em breve](https://img.shields.io/badge/YouTube-Em_breve-555555?style=for-the-badge&logo=youtube&logoColor=white)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@historinhasbr3d)
 
 
 **Este perfil acompanha a evolução da equipe e dos projetos
